@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="C:\Users\shubh\OneDrive\Desktop\coding\number_guessing_project\tailwind4\input.css" > -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link href="./output.css" rel="stylesheet"> 
+</head>
+<body class="bg-black">
+    <div class=" h-screen items-center justify-center flex">
+   <div class="bg-sky-400 size-150 m-7 relative "> 
+
+    <div class="bg-green-400 text-white p-4 text-center text-4xl font-bold "> 🎯NUMBER GUESSING GAME🎯
+
+    </div>
+        <p class=" text-white p-7 text-center text-3xl font-bold "> GUESS THE NUMBER TAKE THE TROPHY !!🏆</p>
+       <div id="show_text" class="my-8 mx-60 text-center bg-amber-300 inline-block ">
+</div>
+        <div class=" my-3 text-center">
+<input id="input" type="number" ></div>
+<div class="my-3 text-center ">
+<button class=""  onclick="guessing_number()" id="submitbtn" > </button>
+</div>
+            <div id="form" class=" my-5 mx-55 justify-center bg-amber-50 inline-block">  </div>
+
+        <p class="font-bold text-black m-10 text-2xl absolute bottom-0 left-0">
+            ⏰TIMER <span id="timer" class="font-bold">120</span> SEC
+        </p>
+        <div class="flex justify-center ">
+        <button onclick="startgame()"id="start.g" class=" cursor-pointer border-2 bottom-25 rounded-4xl  bg-amber-500 absolute w-40 h-20 px-6 py-0.5 text-center text-3xl ">START GAME</button>
+        </div>
+        <div class="">
+        <button onclick="restart1()" id="restart" class=""></button>
+     </div>
+        <div  class="font-bold text-black m-10 text-2xl absolute bottom-0 right-0">
+            🎯SCORE <span id="score" class="font-bold">0</span>
+        </div>
+     </div>
+   </div>
+       <script src="myscript.js"></script>
+
+</body>
+</html>
